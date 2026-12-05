@@ -7,12 +7,14 @@
       "title": "Subreddit Name",
       "type": "string",
       "description": "Target subreddit without r/ prefix.",
+      "editor": "textfield",
       "default": "SaaS"
     },
     "query": {
       "title": "Search Keyword",
       "type": "string",
       "description": "Buying-intent keyword phrase.",
+      "editor": "textfield",
       "default": "alternative"
     }
   },
