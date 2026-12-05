@@ -1,0 +1,23 @@
+{
+  "title": "Reddit Lead Finder Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "subreddit": {
+      "title": "Subreddit Name",
+      "type": "string",
+      "description": "Target subreddit without r/ prefix.",
+      "default": "SaaS"
+    },
+    "query": {
+      "title": "Search Keyword",
+      "type": "string",
+      "description": "Buying-intent keyword phrase.",
+      "default": "alternative"
+    }
+  },
+  "required": [
+    "subreddit",
+    "query"
+  ]
+}

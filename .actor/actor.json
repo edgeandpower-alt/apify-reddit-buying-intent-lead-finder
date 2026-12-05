@@ -1,0 +1,13 @@
+{
+  "actorSpecification": 1,
+  "name": "reddit-buying-intent-lead-finder",
+  "title": "Reddit B2B Buying-Intent Lead & Alternative Finder",
+  "description": "Search public subreddits for high-intent buyers actively asking for tool alternatives, pricing comparisons, and automation help.",
+  "version": "0.1",
+  "meta": {
+    "templateId": "python-start"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "dockerfile": "../Dockerfile"
+}

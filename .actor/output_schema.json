@@ -1,0 +1,14 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Reddit Buying-Intent Leads Dataset",
+  "description": "Search public subreddits for high-intent buyers actively asking for tool alternatives, pricing comparisons, and automation help.",
+  "type": "object",
+  "properties": {
+    "resultsDataset": {
+      "type": "string",
+      "title": "Extracted Structured Dataset",
+      "description": "Structured JSON/CSV dataset produced by this Actor run.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}
